@@ -1,0 +1,2 @@
+Hello students!
+This file was created using FileWriter.
